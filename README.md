@@ -54,5 +54,5 @@ A simple web app that finds your exact age in years, months and days from your d
 
 ## Author
 
-**Akash Jarang**
+**J Akash**
 GitHub: [jarangakash-hub](https://github.com/jarangakash-hub)
